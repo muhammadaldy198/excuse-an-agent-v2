@@ -7,6 +7,7 @@
 // output. No trailing newline: the file holds exactly the line, 102
 // characters (sha256 e72b19c4bebf08465f9ebb1783ad00c3fc051d2e51339796ebc4f41300324c6c),
 // inside the 1-200 gate. Verified 2x byte-identical with Node.
+// Fix 28 Nov 2026 (Teguh review: insertion check): +1 comment line only, output unchanged.
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
